@@ -1,20 +1,20 @@
 # Hi, I'm Akshay Kumar 👋
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=800&color=3BA55D&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Backend+%26+Systems;LeetCode+Knight+%7C+Codeforces+Specialist+%7C+CodeChef+4-Star;Building+Reliable+Backend+and+Real-Time+Systems;C%2B%2B+%7C+Node.js+%7C+Redis+%7C+MySQL+%7C+WebSockets)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=800&color=3BA55D&center=true&vCenter=true&width=750&lines=Backend+%26+Systems+%7C+CS+Undergrad+at+IIIT+Lucknow;LeetCode+Knight+%7C+Codeforces+Specialist+%7C+CodeChef+4-Star;Node.js+%7C+Redis+%7C+MySQL+%7C+MongoDB+%7C+Python)
 
 ---
 
 ## 🚀 About Me
 
-🎓 B.Tech **Computer Science and Business** student at **IIIT Lucknow**, graduating in **2027**
+🎓 B.Tech **Computer Science and Business** at **IIIT Lucknow** (CGPA 8.06), graduating **June 2027**
 
-💻 Interested in **Software Engineering, Backend Systems, Distributed Systems, and Systems Programming**
+💻 Interested in **backend systems, distributed systems and AI tooling**
 
-⚙️ I enjoy building systems involving **APIs, databases, concurrency, caching, networking, and real-time communication**
+⚙️ I like building things around **concurrency, caching, idempotency, databases and MCP-based agent tooling**
 
-🏆 **LeetCode Knight (1872)** · **Codeforces Specialist (1518)** · **CodeChef 4-Star (1831)**
+🏆 **LeetCode Knight (1872)** · **Codeforces Specialist (1518)** · **CodeChef 4-Star (1831)** · 1400+ problems solved
 
-🧠 Selected for **Amazon ML Summer School 2025**
+🧠 Top 3,000 nationwide, **Amazon ML Summer School 2025**
 
 ---
 
@@ -22,109 +22,94 @@
 
 ### Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Backend & Web
 
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 ### Databases & Infrastructure
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_EC2-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 # 🚀 Featured Projects
 
-## ⚡ Order Execution Client
-
-**C++17 networked trading client integrating Deribit APIs and real-time market-data streams.**
-
-- Integrated authenticated **JSON-RPC** workflows with persistent **WebSocket** market-data streams
-- Implemented order placement, modification, cancellation, open-order retrieval, and position queries
-- Added timeout-aware transport handling, TLS verification, and structured API failure handling
-- Hardened concurrency using **RAII-managed WebSocket threads and synchronized shared state**
-- Built reproducible **CMake + Docker** workflows
-
-**Tech:** C++17 · libcurl · WebSocket++ · OpenSSL · JSON-RPC · WebSockets · CMake · Docker
-
-[View Repository](https://github.com/algoAkshay/order-execution-client)
-
----
-
 ## 🥕 Carrot on Cloud
 
-**Codeforces rating prediction platform backed by a centralized scalable backend.**
+**Codeforces rating prediction platform: Express.js backend plus a Manifest V3 Chrome extension.**
 
-- Designed **Redis distributed locking using `SET NX PX`** so only one worker refreshes contest data
-- Reduced redundant Codeforces API requests from `n` participant-triggered calls to **1**
-- Integrated an **O(n log n) FFT-based rating prediction algorithm**
-- Batched MySQL writes in **1000-record batches**
-- Added live-computation fallback when database access fails
+- Deployed on **AWS EC2** with Docker Compose and Caddy HTTPS
+- **Redis distributed lock** (`SET NX PX` with owner-validated Lua release) prevents duplicate computation across concurrent contest refreshes
+- Serves **stale cached results while refreshing in the background**, so requests never wait on recalculation
+- **FFT-based rating prediction** (adapted from open-source implementations) using convolution instead of pairwise comparisons
+- **1,000-record batch upserts** into MySQL, with an on-demand computation fallback if the database connection fails
 
-**Tech:** Node.js · Express.js · MySQL · Redis · REST APIs · Chrome Extension
+**Tech:** Node.js · Express.js · Redis · MySQL · Docker · Caddy · Chrome Extension
 
-[View Repository](https://github.com/algoAkshay/Carrot-on-Cloud)
-
----
-
-## 🧠 RecallForge
-
-**Deterministic research-memory assistant combining persistent memory with fresh web retrieval.**
-
-- Designed routing between persisted research memory and fresh retrieval using freshness, relevance, evidence coverage, and answerability gates
-- Built persistent semantic memory with **MiniLM embeddings, FAISS, SHA-256 deduplication, and SQLite**
-- Implemented a **MEMORY → WEB recovery path** when stored evidence is insufficient
-- Achieved **15/16 correct routing decisions with 0 false-MEMORY decisions** on a controlled held-out evaluation
-
-**Tech:** Python · LangChain · Gemini · Sentence Transformers · FAISS · SQLite · Streamlit
-
-[View Repository](https://github.com/algoAkshay/RecallForge)
+[GitHub](https://github.com/algoAkshay/Carrot-on-Cloud)
 
 ---
 
-## 🎮 Deton8
+## 🧬 Helix
 
-**Real-time multiplayer Chain Reaction game with server-side game state.**
+**Local-first shared memory layer for AI coding agents (beta).**
 
-- Built a real-time multiplayer backend using **Node.js, TypeScript, Express, and Socket.IO**
-- Implemented room-based multiplayer and server-side move handling
-- Built game lifecycle and disconnect handling for multiplayer sessions
-- Containerized the backend using **Docker**
+- Any MCP-compatible agent reads and writes the same project decisions and preferences through **12 MCP tools**, a CLI, and generated config for **8 clients**
+- Write pipeline **redacts secrets** and classifies each fact as add, update, duplicate or replacement; replaced facts get a `valid_to` timestamp so history stays queryable
+- **Hybrid search in a single SQLite file:** cosine vector search + FTS5 keyword search merged with Reciprocal Rank Fusion, graph expansion and multi-signal ranking, packed into a token budget
+- **Quarantine** for facts from untrusted contributors, and **encrypted, signed export** that rejects tampered files
+- **380 automated tests** (pytest)
 
-**Tech:** TypeScript · Node.js · Express.js · Socket.IO · Docker
+**Tech:** Python · SQLite (FTS5) · MCP · PyNaCl
+
+[GitHub](https://github.com/algoAkshay/helix) · [Website](https://helix-site.algoakshay.workers.dev/)
+
+---
+
+## 🍽️ IIITL Mess Portal
+
+**Full-stack mess coupon and meal management app for my campus.**
+
+- Google sign-in, online meal-coupon purchase, **QR check-in** and Gemini-assisted meal selection
+- **Idempotent payment fulfilment:** signature-verified Razorpay webhooks and atomic order claims, so retries and replayed payments credit coupons only once
+- **Double redemption prevented** with a single atomic MongoDB update; scanning restricted to authorized accounts
+- Weekly coupon rollover with database cursors and batched writes; admin meal counts via MongoDB aggregation
+- Deployed on Render with MongoDB Atlas
+
+**Tech:** React · Node.js · Express.js · MongoDB · Razorpay · Google OAuth · Gemini
+
+[GitHub](https://github.com/algoAkshay/IIITL-Mess-Portal)
+
+---
+
+# 🧪 Other Projects
+
+- ⚡ **[Order Execution Client](https://github.com/algoAkshay/order-execution-client):** C++17 client for the Deribit API with JSON-RPC over WebSocket, TLS verification, RAII-managed WebSocket threads, CMake + Docker
+- 🧠 **[RecallForge](https://github.com/algoAkshay/RecallForge):** research assistant that routes between persisted memory (MiniLM, FAISS, SQLite) and fresh web retrieval; 15/16 correct routing decisions on a held-out evaluation
+- 🎮 **Deton8:** multiplayer Chain Reaction game with server-side game state (Node.js, TypeScript, Socket.IO, Docker)
 
 ---
 
 # 🏆 Competitive Programming
 
-- 🟢 **LeetCode:** Knight — **1872**
-- 🔵 **Codeforces:** Specialist — **1518**
-- 🟤 **CodeChef:** 4-Star — **1831**
-- 🥇 CodeChef Starters 178 — **Global Rank 108**
-- 🥇 CodeChef Starters 179 — **Global Rank 261**
-
----
-
-## 🎓 Highlights
-
-- **Amazon ML Summer School 2025** — Selected among the top 3,000 students across India
-- B.Tech in **Computer Science and Business** at IIIT Lucknow
-- Expected Graduation: **June 2027**
+- 🟢 **LeetCode:** Knight, **1872**
+- 🔵 **Codeforces:** Specialist, **1518**
+- 🟤 **CodeChef:** 4-Star, **1831**
+- 🥇 CodeChef Starters 178 / 179: Global Rank **108 / 261**
 
 ---
 
@@ -140,12 +125,8 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:akshaykumarsingh071825@gmail.com">
+<a href="mailto:algoakshay07@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
-
----
-
-![](https://komarev.com/ghpvc/?username=algoAkshay&style=for-the-badge)
